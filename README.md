@@ -2,20 +2,9 @@
 
 ### Simple Setup · Mining Statistics · CPU & GPU Mining
 
-<p align="center">
-  <strong>Configure · Connect · Monitor · Optimize</strong>
-</p>
 
-<p align="center">
-  EasyMiner is a cryptocurrency mining application designed to simplify mining configuration, hardware monitoring, and mining statistics.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Category-Crypto%20Mining-blue" alt="Cryptocurrency mining">
-  <img src="https://img.shields.io/badge/Platform-Windows-lightgrey" alt="Platform">
-  <img src="https://img.shields.io/badge/Mining-CPU%20%7C%20GPU-green" alt="CPU and GPU mining">
-  <img src="https://img.shields.io/badge/License-See%20Repository-orange" alt="License">
-</p>
+Download latest version from Releases   
+  https://github.com/EasyMinercom/EasyMiner/releases/
 
 ---
 
