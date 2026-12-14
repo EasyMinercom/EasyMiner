@@ -43,10 +43,6 @@ EasyMiner can be relevant to users learning about cryptocurrency mining, configu
 
 Start with the project's upstream distribution and available source files.
 
-- **Project information:** https://github.com/EasyMiners/EasyMiner
-- **Release history:** https://github.com/EasyMiners/EasyMiner/releases
-- **Historical upstream download:** https://sourceforge.net/projects/easyminer/
-
 Verify the publisher, file name, version, and source before running an installer.
 
 ### Step 2 — Check Compatibility
